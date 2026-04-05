@@ -19,11 +19,13 @@ export interface OrderItem {
 export interface Order {
   id: string;
   customerId: string;
-  status: 'Draft' | 'Quoted' | 'Paid' | 'Cancelled';
+  status: 'Draft' | 'Quoted' | 'Partially Paid' | 'Paid' | 'Cancelled';
   items: OrderItem[];
   subtotal: number;
   discount: number;
+  shippingCost?: number;
   grandTotal: number;
+  deposit?: number;
   dateIssued: Date;
   datePaid?: Date;
 }
@@ -49,6 +51,6 @@ export interface Employee {
   workerId: string;
   position: string;
   email: string;
-  role: 'Admin' | 'HR' | 'Staff';
+  role: 'Executive' | 'HR' | 'Staff';
   createdAt: Date;
 }

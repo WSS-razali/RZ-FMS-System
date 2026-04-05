@@ -76,18 +76,18 @@ export default function HRPage() {
     <div className="max-w-6xl mx-auto">
       {/* Header */}
       <div className="flex items-center gap-3 mb-8">
-        <div className="bg-blue-100 text-blue-600 p-2.5 rounded-xl">
+        <div className="bg-black text-white p-2.5 rounded-xl">
           <UserCheck size={24} />
         </div>
         <div>
-          <h1 className="text-2xl font-bold text-slate-800">HR Management</h1>
-          <p className="text-sm text-slate-500">Create and manage staff accounts</p>
+          <h1 className="text-2xl font-bold text-black">HR Management</h1>
+          <p className="text-sm text-neutral-500">Create and manage staff accounts</p>
         </div>
       </div>
 
       {/* Add New Staff Form */}
-      <div className="bg-white rounded-2xl shadow-sm border border-slate-200 p-6 mb-8">
-        <h2 className="text-lg font-semibold text-slate-700 mb-5 flex items-center gap-2">
+      <div className="bg-white rounded-2xl shadow-sm border border-neutral-200 p-6 mb-8">
+        <h2 className="text-lg font-semibold text-black mb-5 flex items-center gap-2">
           <Plus size={18} />
           Add New Staff
         </h2>
@@ -96,109 +96,109 @@ export default function HRPage() {
           <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
             {/* Full Name */}
             <div>
-              <label className="block text-sm font-medium text-slate-600 mb-1.5">
+              <label className="block text-sm font-medium text-neutral-600 mb-1.5">
                 Full Name
               </label>
               <input
                 {...register("fullName")}
                 placeholder="e.g. Ahmad bin Ali"
-                className="w-full px-4 py-2.5 rounded-lg border border-slate-300 bg-slate-50 text-slate-800 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-blue-500 transition"
+                className="w-full px-4 py-2.5 rounded-lg border border-neutral-300 bg-white text-black placeholder-neutral-400 focus:outline-none focus:ring-2 focus:ring-red-900 focus:border-red-900 transition"
               />
               {errors.fullName && (
-                <p className="text-red-500 text-xs mt-1">{errors.fullName.message}</p>
+                <p className="text-red-900/80 text-xs mt-1">{errors.fullName.message}</p>
               )}
             </div>
 
             {/* Worker ID — This is the staff login identifier */}
             <div>
-              <label className="block text-sm font-medium text-slate-600 mb-1.5">
-                Worker ID <span className="text-xs text-slate-400">(used for login)</span>
+              <label className="block text-sm font-medium text-neutral-600 mb-1.5">
+                Worker ID <span className="text-xs text-neutral-400">(used for login)</span>
               </label>
               <input
                 {...register("workerId")}
                 placeholder="e.g. RZ001"
-                className="w-full px-4 py-2.5 rounded-lg border border-slate-300 bg-slate-50 text-slate-800 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-blue-500 transition"
+                className="w-full px-4 py-2.5 rounded-lg border border-neutral-300 bg-white text-black placeholder-neutral-400 focus:outline-none focus:ring-2 focus:ring-red-900 focus:border-red-900 transition"
               />
               {errors.workerId && (
-                <p className="text-red-500 text-xs mt-1">{errors.workerId.message}</p>
+                <p className="text-red-900/80 text-xs mt-1">{errors.workerId.message}</p>
               )}
             </div>
 
             {/* Position */}
             <div>
-              <label className="block text-sm font-medium text-slate-600 mb-1.5">
+              <label className="block text-sm font-medium text-neutral-600 mb-1.5">
                 Position
               </label>
               <input
                 {...register("position")}
                 placeholder="e.g. Sales Executive"
-                className="w-full px-4 py-2.5 rounded-lg border border-slate-300 bg-slate-50 text-slate-800 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-blue-500 transition"
+                className="w-full px-4 py-2.5 rounded-lg border border-neutral-300 bg-white text-black placeholder-neutral-400 focus:outline-none focus:ring-2 focus:ring-red-900 focus:border-red-900 transition"
               />
               {errors.position && (
-                <p className="text-red-500 text-xs mt-1">{errors.position.message}</p>
+                <p className="text-red-900/80 text-xs mt-1">{errors.position.message}</p>
               )}
             </div>
 
             {/* Email */}
             <div>
-              <label className="block text-sm font-medium text-slate-600 mb-1.5">
+              <label className="block text-sm font-medium text-neutral-600 mb-1.5">
                 Email
               </label>
               <input
                 {...register("email")}
                 type="email"
                 placeholder="e.g. ahmad@rzmega.com"
-                className="w-full px-4 py-2.5 rounded-lg border border-slate-300 bg-slate-50 text-slate-800 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-blue-500 transition"
+                className="w-full px-4 py-2.5 rounded-lg border border-neutral-300 bg-white text-black placeholder-neutral-400 focus:outline-none focus:ring-2 focus:ring-red-900 focus:border-red-900 transition"
               />
               {errors.email && (
-                <p className="text-red-500 text-xs mt-1">{errors.email.message}</p>
+                <p className="text-red-900/80 text-xs mt-1">{errors.email.message}</p>
               )}
             </div>
 
             {/* Password */}
             <div>
-              <label className="block text-sm font-medium text-slate-600 mb-1.5">
+              <label className="block text-sm font-medium text-neutral-600 mb-1.5">
                 Password
               </label>
               <input
                 {...register("password")}
                 type="password"
                 placeholder="Minimum 6 characters"
-                className="w-full px-4 py-2.5 rounded-lg border border-slate-300 bg-slate-50 text-slate-800 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-blue-500 transition"
+                className="w-full px-4 py-2.5 rounded-lg border border-neutral-300 bg-white text-black placeholder-neutral-400 focus:outline-none focus:ring-2 focus:ring-red-900 focus:border-red-900 transition"
               />
               {errors.password && (
-                <p className="text-red-500 text-xs mt-1">{errors.password.message}</p>
+                <p className="text-red-900/80 text-xs mt-1">{errors.password.message}</p>
               )}
             </div>
 
             {/* Role */}
             <div>
-              <label className="block text-sm font-medium text-slate-600 mb-1.5">
+              <label className="block text-sm font-medium text-neutral-600 mb-1.5">
                 Role
               </label>
               <select
                 {...register("role")}
-                className="w-full px-4 py-2.5 rounded-lg border border-slate-300 bg-slate-50 text-slate-800 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-blue-500 transition"
+                className="w-full px-4 py-2.5 rounded-lg border border-neutral-300 bg-white text-black focus:outline-none focus:ring-2 focus:ring-red-900 focus:border-red-900 transition"
               >
                 <option value="">Select a role</option>
-                <option value="Admin">Admin</option>
+                <option value="Executive">Executive</option>
                 <option value="HR">HR</option>
                 <option value="Staff">Staff</option>
               </select>
               {errors.role && (
-                <p className="text-red-500 text-xs mt-1">{errors.role.message}</p>
+                <p className="text-red-900/80 text-xs mt-1">{errors.role.message}</p>
               )}
             </div>
           </div>
 
           {/* Messages */}
           {successMsg && (
-            <div className="bg-green-50 border border-green-200 text-green-700 text-sm rounded-lg px-4 py-3">
+            <div className="bg-neutral-100 border border-neutral-200 text-black text-sm rounded-lg px-4 py-3">
               {successMsg}
             </div>
           )}
           {errorMsg && (
-            <div className="bg-red-50 border border-red-200 text-red-600 text-sm rounded-lg px-4 py-3">
+            <div className="bg-red-900/10 border border-red-900/20 text-red-900 text-sm rounded-lg px-4 py-3">
               {errorMsg}
             </div>
           )}
@@ -207,7 +207,7 @@ export default function HRPage() {
           <button
             type="submit"
             disabled={isSubmitting}
-            className="flex items-center gap-2 px-6 py-2.5 bg-blue-600 hover:bg-blue-700 disabled:bg-blue-400 text-white font-medium rounded-lg transition focus:outline-none focus:ring-2 focus:ring-blue-500 focus:ring-offset-2"
+            className="flex items-center gap-2 px-6 py-2.5 bg-red-800 hover:bg-red-900 disabled:bg-neutral-400 text-white font-medium rounded-lg transition focus:outline-none focus:ring-2 focus:ring-red-900 focus:ring-offset-2"
           >
             {isSubmitting ? (
               <>
@@ -225,26 +225,26 @@ export default function HRPage() {
       </div>
 
       {/* Employees Table */}
-      <div className="bg-white rounded-2xl shadow-sm border border-slate-200 overflow-hidden">
-        <div className="px-6 py-4 border-b border-slate-200">
-          <h2 className="text-lg font-semibold text-slate-700">
+      <div className="bg-white rounded-2xl shadow-sm border border-neutral-200 overflow-hidden">
+        <div className="px-6 py-4 border-b border-neutral-200">
+          <h2 className="text-lg font-semibold text-black">
             Staff Directory ({employees.length})
           </h2>
         </div>
 
         {isLoading ? (
           <div className="flex items-center justify-center py-12">
-            <Loader2 size={24} className="animate-spin text-slate-400" />
+            <Loader2 size={24} className="animate-spin text-neutral-400" />
           </div>
         ) : employees.length === 0 ? (
-          <div className="text-center py-12 text-slate-400">
+          <div className="text-center py-12 text-neutral-400">
             <UserCheck size={40} className="mx-auto mb-3 opacity-50" />
             <p>No staff accounts yet. Add your first employee above.</p>
           </div>
         ) : (
           <div className="overflow-x-auto">
             <table className="w-full text-sm text-left">
-              <thead className="bg-slate-50 text-slate-500 uppercase text-xs">
+              <thead className="bg-neutral-50 text-neutral-500 uppercase text-xs">
                 <tr>
                   <th className="px-6 py-3 font-medium">Worker ID</th>
                   <th className="px-6 py-3 font-medium">Name</th>
@@ -253,25 +253,25 @@ export default function HRPage() {
                   <th className="px-6 py-3 font-medium">Role</th>
                 </tr>
               </thead>
-              <tbody className="divide-y divide-slate-100">
+              <tbody className="divide-y divide-neutral-100">
                 {employees.map((emp) => (
-                  <tr key={emp.id} className="hover:bg-slate-50 transition">
-                    <td className="px-6 py-4 font-mono font-semibold text-blue-600">
+                  <tr key={emp.id} className="hover:bg-neutral-50 transition">
+                    <td className="px-6 py-4 font-mono font-semibold text-red-800">
                       {emp.workerId}
                     </td>
-                    <td className="px-6 py-4 font-medium text-slate-800">
+                    <td className="px-6 py-4 font-medium text-black">
                       {emp.fullName}
                     </td>
-                    <td className="px-6 py-4 text-slate-600">{emp.position}</td>
-                    <td className="px-6 py-4 text-slate-600">{emp.email}</td>
+                    <td className="px-6 py-4 text-neutral-600">{emp.position}</td>
+                    <td className="px-6 py-4 text-neutral-600">{emp.email}</td>
                     <td className="px-6 py-4">
                       <span
                         className={`inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium ${
-                          emp.role === "Admin"
-                            ? "bg-purple-100 text-purple-700"
+                          emp.role === "Executive"
+                            ? "bg-black text-white"
                             : emp.role === "HR"
-                            ? "bg-blue-100 text-blue-700"
-                            : "bg-slate-100 text-slate-700"
+                            ? "bg-red-800 text-white"
+                            : "bg-white text-black border border-neutral-300"
                         }`}
                       >
                         {emp.role}

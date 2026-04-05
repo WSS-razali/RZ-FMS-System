@@ -26,17 +26,19 @@ export function formatDate(date: Date | Timestamp): string {
   })
 }
 
-// Calculates subtotal, applies discount, and returns the grand total
+// Calculates subtotal, applies discount + shipping, and returns the grand total and deposit tracking
 export function calculateOrderTotals(
   items: OrderItem[],
-  discount: number = 0
-): { subtotal: number; discount: number; grandTotal: number } {
+  discount: number = 0,
+  shippingCost: number = 0,
+  deposit: number = 0
+): { subtotal: number; discount: number; shippingCost: number; grandTotal: number; deposit: number } {
   const subtotal = items.reduce(
     (sum, item) => sum + item.quantity * item.unitPrice,
     0
   )
-  const grandTotal = Math.max(subtotal - discount, 0)
-  return { subtotal, discount, grandTotal }
+  const grandTotal = Math.max(subtotal - discount + shippingCost, 0)
+  return { subtotal, discount, shippingCost, grandTotal, deposit }
 }
 
 // Generates a document reference: RZ/[TYPE]/[YY]/[PADDED_NUMBER]

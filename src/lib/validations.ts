@@ -2,12 +2,12 @@ import { z } from 'zod';
 
 // Customer Schema — validates all client data before writing to Firestore
 export const customerSchema = z.object({
-  // Name is required to identify the customer
-  name: z.string().min(1, 'Customer name is required'),
+  // Name is optional, company is the primary identifier
+  name: z.string().optional(),
   // Company is required for B2B invoicing context
   company: z.string().min(1, 'Company name is required'),
-  // Email must be a valid format for communication and invoicing
-  email: z.string().email('A valid email address is required'),
+  // Email is optional but useful for communication and invoicing
+  email: z.string().optional(),
   // Phone is required for direct contact
   phone: z.string().min(1, 'Phone number is required'),
   // Address is optional at validation level but useful for delivery/invoicing
@@ -63,5 +63,5 @@ export const employeeSchema = z.object({
   // Password must be at least 6 characters (Firebase Auth minimum)
   password: z.string().min(6, 'Password must be at least 6 characters'),
   // Role restricts access level within the dashboard
-  role: z.enum(['Admin', 'HR', 'Staff']),
+  role: z.enum(['Executive', 'HR', 'Staff']),
 });

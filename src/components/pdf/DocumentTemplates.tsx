@@ -80,346 +80,6 @@ const GRAY_TEXT = "#555555";
 const BORDER = "#333333";
 const LIGHT_BORDER = "#CCCCCC";
 
-const s = StyleSheet.create({
-  page: {
-    fontFamily: "Helvetica",
-    fontSize: 9,
-    paddingTop: 35,
-    paddingBottom: 70,
-    paddingHorizontal: 40,
-    color: BLACK,
-  },
-
-  // ---- HEADER ----
-  headerRow: {
-    flexDirection: "row",
-    justifyContent: "space-between",
-    alignItems: "flex-start",
-    marginBottom: 6,
-  },
-  logo: {
-    width: 100,
-    height: "auto",
-  },
-  companyInfoRight: {
-    textAlign: "right",
-    maxWidth: 220,
-  },
-  companyName: {
-    fontSize: 14,
-    fontFamily: "Helvetica-Bold",
-    color: RED,
-    textAlign: "right",
-    marginBottom: 2,
-  },
-  companyReg: {
-    fontSize: 7,
-    color: GRAY_TEXT,
-    textAlign: "right",
-    marginBottom: 4,
-  },
-  companyLine: {
-    fontSize: 7.5,
-    color: GRAY_TEXT,
-    lineHeight: 1.5,
-    textAlign: "right",
-  },
-
-  // ---- DOC TITLE ----
-  docTitleContainer: {
-    alignItems: "center",
-    marginBottom: 14,
-    marginTop: 4,
-  },
-  docTitle: {
-    fontSize: 22,
-    fontFamily: "Helvetica-Bold",
-    color: BLACK,
-    textTransform: "uppercase",
-    letterSpacing: 4,
-  },
-  redLine: {
-    height: 2.5,
-    backgroundColor: RED,
-    marginTop: 6,
-    width: "100%",
-  },
-
-  // ---- BILL TO + DOC INFO ----
-  infoRow: {
-    flexDirection: "row",
-    justifyContent: "space-between",
-    marginTop: 14,
-    marginBottom: 16,
-  },
-  infoBlock: {
-    width: "48%",
-  },
-  infoLabel: {
-    fontSize: 8,
-    fontFamily: "Helvetica-Bold",
-    color: RED,
-    textTransform: "uppercase",
-    letterSpacing: 1,
-    marginBottom: 5,
-  },
-  infoText: {
-    fontSize: 8.5,
-    lineHeight: 1.7,
-    color: BLACK,
-  },
-  infoBold: {
-    fontSize: 8.5,
-    fontFamily: "Helvetica-Bold",
-    color: BLACK,
-  },
-
-  // ---- TABLE ----
-  tableContainer: {
-    marginBottom: 10,
-  },
-  tableHeader: {
-    flexDirection: "row",
-    backgroundColor: GRAY_BG,
-    borderTopWidth: 0.5,
-    borderTopColor: BORDER,
-    borderBottomWidth: 0.5,
-    borderBottomColor: BORDER,
-    paddingVertical: 7,
-    paddingHorizontal: 4,
-  },
-  tableRow: {
-    flexDirection: "row",
-    borderBottomWidth: 0.5,
-    borderBottomColor: LIGHT_BORDER,
-    paddingVertical: 6,
-    paddingHorizontal: 4,
-  },
-  colNo: { width: "6%", textAlign: "center" },
-  colDesc: { width: "36%", paddingRight: 4 },
-  colPrice: { width: "16%", textAlign: "right" },
-  colQty: { width: "10%", textAlign: "center" },
-  colDiscount: { width: "14%", textAlign: "right" },
-  colAmount: { width: "18%", textAlign: "right" },
-  thText: {
-    fontSize: 7,
-    fontFamily: "Helvetica-Bold",
-    color: GRAY_TEXT,
-    textTransform: "uppercase",
-    letterSpacing: 0.5,
-  },
-  tdText: {
-    fontSize: 8.5,
-    color: BLACK,
-  },
-
-  // ---- TOTALS ----
-  totalsContainer: {
-    flexDirection: "row",
-    justifyContent: "flex-end",
-    marginTop: 8,
-  },
-  totalsBox: {
-    width: "42%",
-  },
-  totalRow: {
-    flexDirection: "row",
-    justifyContent: "space-between",
-    paddingVertical: 3.5,
-    paddingHorizontal: 6,
-  },
-  totalLabel: {
-    fontSize: 8.5,
-    color: GRAY_TEXT,
-  },
-  totalValue: {
-    fontSize: 8.5,
-    fontFamily: "Helvetica-Bold",
-    color: BLACK,
-  },
-  grandTotalRow: {
-    flexDirection: "row",
-    justifyContent: "space-between",
-    paddingVertical: 7,
-    paddingHorizontal: 6,
-    backgroundColor: RED,
-    marginTop: 3,
-  },
-  grandTotalLabel: {
-    fontSize: 10,
-    fontFamily: "Helvetica-Bold",
-    color: "#FFFFFF",
-  },
-  grandTotalValue: {
-    fontSize: 10,
-    fontFamily: "Helvetica-Bold",
-    color: "#FFFFFF",
-  },
-
-  // ---- LEGAL FOOTER ----
-  legalFooter: {
-    position: "absolute",
-    bottom: 25,
-    left: 40,
-    right: 40,
-  },
-  legalLine: {
-    height: 0.5,
-    backgroundColor: LIGHT_BORDER,
-    marginBottom: 6,
-  },
-  legalText: {
-    fontSize: 6,
-    color: GRAY_TEXT,
-    lineHeight: 1.5,
-    textAlign: "center",
-  },
-
-  // ---- PAGE 2: T&C ----
-  tcTitle: {
-    fontSize: 18,
-    fontFamily: "Helvetica-Bold",
-    color: BLACK,
-    textAlign: "center",
-    textTransform: "uppercase",
-    letterSpacing: 3,
-    marginBottom: 18,
-  },
-  tcSection: {
-    marginBottom: 12,
-  },
-  tcHeading: {
-    fontSize: 9.5,
-    fontFamily: "Helvetica-Bold",
-    color: RED,
-    marginBottom: 4,
-  },
-  tcBody: {
-    fontSize: 8,
-    lineHeight: 1.7,
-    color: BLACK,
-  },
-
-  // ---- PAYMENT BOX ----
-  paymentBox: {
-    borderWidth: 1,
-    borderColor: RED,
-    padding: 12,
-    marginTop: 10,
-    marginBottom: 18,
-  },
-  paymentTitle: {
-    fontSize: 10,
-    fontFamily: "Helvetica-Bold",
-    color: RED,
-    marginBottom: 5,
-    textTransform: "uppercase",
-  },
-  paymentDetail: {
-    fontSize: 8.5,
-    lineHeight: 1.7,
-    color: BLACK,
-  },
-
-  // ---- SIGNATURE BLOCK ----
-  sigBlock: {
-    flexDirection: "row",
-    justifyContent: "space-between",
-    marginTop: 25,
-  },
-  sigBox: {
-    width: "44%",
-  },
-  sigImageContainer: {
-    height: 50,
-    marginBottom: 4,
-    justifyContent: "flex-end",
-  },
-  sigImage: {
-    width: 100,
-    height: "auto",
-  },
-  sigLine: {
-    borderBottomWidth: 1,
-    borderBottomColor: BLACK,
-    marginBottom: 5,
-    height: 50,
-  },
-  sigLabel: {
-    fontSize: 7.5,
-    color: GRAY_TEXT,
-  },
-  sigName: {
-    fontSize: 9,
-    fontFamily: "Helvetica-Bold",
-    color: BLACK,
-    marginTop: 2,
-  },
-
-  // ---- ACCEPTANCE ----
-  acceptTitle: {
-    fontSize: 12,
-    fontFamily: "Helvetica-Bold",
-    color: BLACK,
-    textAlign: "center",
-    textTransform: "uppercase",
-    letterSpacing: 2,
-    marginTop: 20,
-    marginBottom: 15,
-    borderTopWidth: 1,
-    borderTopColor: LIGHT_BORDER,
-    paddingTop: 15,
-  },
-
-  // ---- STAMP / THANK YOU ----
-  thankYouText: {
-    fontSize: 10,
-    fontFamily: "Helvetica-Bold",
-    color: BLACK,
-    textAlign: "center",
-    marginTop: 15,
-  },
-  stampContainer: {
-    flexDirection: "row",
-    justifyContent: "flex-end",
-    marginTop: 15,
-  },
-  stampBox: {
-    width: 160,
-    alignItems: "center",
-  },
-  stampImageContainer: {
-    height: 60,
-    width: "100%",
-    position: "relative",
-  },
-  stampImage: {
-    width: 120,
-    opacity: 0.9,
-    position: "absolute",
-    bottom: -10,
-    left: 20,
-  },
-  stampLine: {
-    borderBottomWidth: 1,
-    borderBottomColor: BLACK,
-    width: "100%",
-    marginBottom: 5,
-    marginTop: 5,
-  },
-  stampLabelText: {
-    fontSize: 8,
-    fontFamily: "Helvetica-Bold",
-    color: BLACK,
-  },
-  stampAutoText: {
-    fontSize: 6,
-    color: GRAY_TEXT,
-    marginTop: 4,
-    lineHeight: 1.4,
-    textAlign: "center",
-  },
-});
 
 // ============================================
 // SHARED COMPONENTS
@@ -430,222 +90,218 @@ interface DocProps {
   customer: Customer;
 }
 
-function DocHeader({ title, docNumber }: { title: string; docNumber: string }) {
-  return (
-    <>
-      <View style={s.headerRow}>
-        {/* Logo on the left */}
-        <Image style={s.logo} src="/logo.png" />
-
-        {/* Company details on the right */}
-        <View style={s.companyInfoRight}>
-          <Text style={s.companyName}>RZ MEGA RESOURCES</Text>
-          <Text style={s.companyReg}>(003707379-A)</Text>
-          <Text style={s.companyLine}>Email: rzmegaresources@gmail.com</Text>
-          <Text style={s.companyLine}>Phone: 012-345 6789</Text>
-          <Text style={s.companyLine}>
-            No. 14, Jalan Mega 1, Taman Perindustrian Mega,
-          </Text>
-          <Text style={s.companyLine}>43500 Semenyih, Selangor</Text>
-        </View>
-      </View>
-
-      {/* Document Title - centered */}
-      <View style={s.docTitleContainer}>
-        <Text style={s.docTitle}>{title}</Text>
-        <Text
-          style={{
-            fontSize: 8,
-            color: GRAY_TEXT,
-            marginTop: 3,
-          }}
-        >
-          {docNumber}
-        </Text>
-        <View style={s.redLine} />
-      </View>
-    </>
-  );
-}
-
-function BillToSection({
-  customer,
-  order,
-  title,
-  docNumber,
-}: {
-  customer: Customer;
-  order: Order;
-  title: string;
-  docNumber: string;
-}) {
-  return (
-    <View style={s.infoRow}>
-      <View style={s.infoBlock}>
-        <Text style={s.infoLabel}>Bill To</Text>
-        <Text style={s.infoBold}>{customer.name}</Text>
-        <Text style={s.infoText}>{customer.company}</Text>
-        <Text style={s.infoText}>Phone: {customer.phone}</Text>
-        {customer.email && (
-          <Text style={s.infoText}>Email: {customer.email}</Text>
-        )}
-        {customer.address && (
-          <Text style={s.infoText}>{customer.address}</Text>
-        )}
-      </View>
-      <View style={s.infoBlock}>
-        <Text style={s.infoLabel}>{title} Details</Text>
-        <Text style={s.infoText}>
-          <Text style={s.infoBold}>{title} No: </Text>
-          {docNumber}
-        </Text>
-        <Text style={s.infoText}>
-          <Text style={s.infoBold}>Date: </Text>
-          {fmtDateCaps(order.dateIssued)}
-        </Text>
-        {order.datePaid && (
-          <Text style={s.infoText}>
-            <Text style={s.infoBold}>Date Paid: </Text>
-            {fmtDateCaps(order.datePaid)}
-          </Text>
-        )}
-        <Text style={s.infoText}>
-          <Text style={s.infoBold}>Status: </Text>
-          {order.status}
-        </Text>
-      </View>
-    </View>
-  );
-}
-
-function ItemsTable({ items }: { items: OrderItem[] }) {
-  return (
-    <View style={s.tableContainer}>
-      {/* Header Row */}
-      <View style={s.tableHeader}>
-        <Text style={[s.thText, s.colNo]}>No.</Text>
-        <Text style={[s.thText, s.colDesc]}>Description</Text>
-        <Text style={[s.thText, s.colPrice]}>Price/Unit</Text>
-        <Text style={[s.thText, s.colQty]}>Qty</Text>
-        <Text style={[s.thText, s.colDiscount]}>Discount</Text>
-        <Text style={[s.thText, s.colAmount]}>Amount</Text>
-      </View>
-      {/* Data Rows */}
-      {items.map((item, idx) => (
-        <View style={s.tableRow} key={item.id || idx}>
-          <Text style={[s.tdText, s.colNo]}>{idx + 1}</Text>
-          <Text style={[s.tdText, s.colDesc]}>{item.description}</Text>
-          <Text style={[s.tdText, s.colPrice]}>
-            {fmtCurrency(item.unitPrice)}
-          </Text>
-          <Text style={[s.tdText, s.colQty]}>{item.quantity}</Text>
-          <Text style={[s.tdText, s.colDiscount]}>—</Text>
-          <Text style={[s.tdText, s.colAmount]}>
-            {fmtCurrency(item.total)}
-          </Text>
-        </View>
-      ))}
-    </View>
-  );
-}
-
-function TotalsSection({ order }: { order: Order }) {
-  return (
-    <View style={s.totalsContainer}>
-      <View style={s.totalsBox}>
-        <View style={s.totalRow}>
-          <Text style={s.totalLabel}>Subtotal</Text>
-          <Text style={s.totalValue}>{fmtCurrency(order.subtotal)}</Text>
-        </View>
-        <View style={s.totalRow}>
-          <Text style={s.totalLabel}>Shipping</Text>
-          <Text style={s.totalValue}>{fmtCurrency(0)}</Text>
-        </View>
-        <View style={s.totalRow}>
-          <Text style={s.totalLabel}>Discount</Text>
-          <Text style={s.totalValue}>-{fmtCurrency(order.discount)}</Text>
-        </View>
-        <View style={s.totalRow}>
-          <Text style={s.totalLabel}>Deposit</Text>
-          <Text style={s.totalValue}>{fmtCurrency(0)}</Text>
-        </View>
-        <View style={s.grandTotalRow}>
-          <Text style={s.grandTotalLabel}>TOTAL AMOUNT</Text>
-          <Text style={s.grandTotalValue}>
-            {fmtCurrency(order.grandTotal)}
-          </Text>
-        </View>
-      </View>
-    </View>
-  );
-}
-
-function LegalFooter() {
-  return (
-    <View style={s.legalFooter} fixed>
-      <View style={s.legalLine} />
-      <Text style={s.legalText}>
-        This document is computer-generated. No signature is required unless
-        stated otherwise.
-      </Text>
-      <Text style={s.legalText}>
-        RZ Mega Resources (003707379-A) is registered under the Business
-        Registration Act 1956.
-      </Text>
-      <Text style={s.legalText}>
-        This business is NOT registered under the Sales and Services Tax (SST)
-        Act 2018 and therefore is not eligible to impose SST.
-      </Text>
-    </View>
-  );
-}
-
-function CompanyStamp({ showAutoText = false }: { showAutoText?: boolean }) {
-  return (
-    <View style={s.stampContainer}>
-      <View style={s.stampBox}>
-        <View style={s.stampImageContainer}>
-          <Text style={{ position: "absolute", bottom: 5, left: 15, fontSize: 8, color: GRAY_TEXT, opacity: 0.5 }}>
-            AUTHORISED SIGNATURE
-          </Text>
-          <Image src="/stamp.png" style={s.stampImage} />
-        </View>
-        <View style={s.stampLine} />
-        <Text style={s.stampLabelText}>AUTHORISED SIGNATURE / COMPANY STAMP</Text>
-        <Text style={s.sigName}>RZ Mega Resources</Text>
-        {showAutoText && (
-          <Text style={s.stampAutoText}>
-            (GENERATED AUTOMATICALLY. NO SIGNATURE FROM RZ MEGA RESOURCES IS REQUIRED.)
-          </Text>
-        )}
-      </View>
-    </View>
-  );
-}
 
 // ============================================
 // RECEIPT DOCUMENT (1 page)
 // ============================================
 
+const rs = StyleSheet.create({
+  page: { fontFamily: "Helvetica", fontSize: 10, paddingTop: 30, paddingBottom: 220, paddingHorizontal: 30, color: BLACK, position: "relative" },
+  watermarkContainer: { position: "absolute", top: 300, left: 100, width: 400, opacity: 0.1, zIndex: -1 },
+  watermark: { width: "100%", height: "auto" },
+  
+  headerRow: { flexDirection: "row", justifyContent: "space-between", alignItems: "flex-start", marginBottom: 25 },
+  logoWrapper: { width: "40%" },
+  logo: { width: 150, height: "auto" },
+  headerRight: { width: "40%", alignItems: "flex-end", paddingTop: 10 },
+  title: { fontSize: 34, fontFamily: "Helvetica-Bold", color: BLACK, letterSpacing: 1, marginBottom: 15 },
+  docInfoRow: { flexDirection: "row", justifyContent: "flex-end", marginBottom: 6, width: "100%" },
+  docInfoLabel: { fontSize: 10, fontFamily: "Helvetica-Bold", letterSpacing: 1, width: 100 },
+  docInfoValue: { fontSize: 10, textAlign: "right", width: 110 },
+
+  addressRow: { flexDirection: "row", justifyContent: "space-between", marginBottom: 25 },
+  fromCol: { width: "45%" },
+  toCol: { width: "45%", alignItems: "flex-end" },
+  sectionTitle: { fontSize: 9, fontFamily: "Helvetica-Bold", marginBottom: 8 },
+  companyName: { fontSize: 12, fontFamily: "Helvetica-Bold", marginBottom: 5 },
+  addressTextSmall: { fontSize: 8.5, lineHeight: 1.6, color: BLACK },
+  billToName: { fontSize: 10, fontFamily: "Helvetica-Bold", marginBottom: 3, textAlign: "right" },
+  billToText: { fontSize: 9, color: GRAY_TEXT, textAlign: "right", marginBottom: 2, textTransform: "uppercase" },
+
+  table: { width: "100%", marginBottom: 15 },
+  th: { flexDirection: "row", backgroundColor: RED, paddingVertical: 6, paddingHorizontal: 5 },
+  thCellLeft: { color: "white", fontSize: 9, fontFamily: "Helvetica-Bold", width: "40%" },
+  thCellCenter: { color: "white", fontSize: 9, fontFamily: "Helvetica-Bold", width: "15%", textAlign: "center" },
+  thCellRight: { color: "white", fontSize: 9, fontFamily: "Helvetica-Bold", width: "15%", textAlign: "right" },
+  tr: { flexDirection: "row", paddingVertical: 10, paddingHorizontal: 5, borderBottomWidth: 0 },
+  tdCellLeft: { fontSize: 9, fontFamily: "Helvetica-Bold", width: "40%" },
+  tdCellCenter: { fontSize: 9, fontFamily: "Helvetica-Bold", width: "15%", textAlign: "center" },
+  tdCellRight: { fontSize: 9, fontFamily: "Helvetica-Bold", width: "15%", textAlign: "right" },
+  
+  footerContainer: { position: "absolute", bottom: 60, left: 30, right: 30 },
+  bottomRow: { flexDirection: "row", justifyContent: "space-between", marginTop: 15 },
+  paymentBoxWrapper: { width: "48%", marginTop: 0 },
+  paymentBox: { flexDirection: "row", borderWidth: 1, borderColor: BLACK },
+  paymentRedPanel: { backgroundColor: RED, padding: 8, width: "32%", justifyContent: "center" },
+  paymentRedText: { color: "white", fontSize: 9, fontFamily: "Helvetica-Bold", textAlign: "center", lineHeight: 1.5 },
+  paymentWhitePanel: { width: "68%" },
+  paymentWhiteTop: { padding: 10, borderBottomWidth: 1, borderBottomColor: BLACK, minHeight: 40, justifyContent: "center" },
+  paymentWhiteBottom: { padding: 10, minHeight: 35, justifyContent: "center" },
+  paymentValueText: { fontSize: 9, color: BLACK },
+  
+  stampImageContainer: { alignItems: "center", marginTop: 20, position: "relative" },
+  stampImage: { width: 140, opacity: 0.9, position: "absolute", bottom: -2, zIndex: -1 },
+
+  signatureLine: { borderTopWidth: 1.5, borderTopColor: BLACK, paddingTop: 6, marginTop: 70 },
+  signatureText: { fontSize: 10, fontFamily: "Helvetica-Bold" },
+  
+  totalsWrapper: { width: "45%" },
+  totalRow: { flexDirection: "row", justifyContent: "flex-end", marginBottom: 8 },
+  totalLabel: { fontSize: 10, fontFamily: "Helvetica-Bold", width: "60%", textAlign: "left" },
+  totalValue: { fontSize: 10, fontFamily: "Helvetica-Bold", width: "40%", textAlign: "right" },
+  amountPaidBox: { backgroundColor: RED, paddingVertical: 10, paddingHorizontal: 10, flexDirection: "row", justifyContent: "space-between", marginTop: 10 },
+  amountPaidLabel: { color: "white", fontSize: 12, fontFamily: "Helvetica-Bold" },
+  amountPaidValue: { color: "white", fontSize: 12, fontFamily: "Helvetica-Bold" },
+  
+  legalNote: { fontSize: 7, color: GRAY_TEXT, lineHeight: 1.4, marginTop: 10, fontStyle: "italic" },
+  
+  footerText: { position: "absolute", bottom: 30, left: 0, right: 0, textAlign: "center", color: GRAY_TEXT, fontSize: 11 }
+});
+
 export function ReceiptDocument({ order, customer }: DocProps) {
   const seq = extractSequence(order.id);
   const docNumber = generateDocReference("OR", seq);
+  const dateStr = fmtDateCaps(order.dateIssued);
+
+  // Dynamic Payment Calculations
+  const depositAmount = order.deposit || 0;
+  const balanceAmount = order.grandTotal - depositAmount;
+  // If partially paid, they only paid the deposit. If fully paid, they paid the grand total.
+  const amountPaid = order.status === "Partially Paid" ? depositAmount : order.grandTotal;
 
   return (
     <Document>
-      <Page size="A4" style={s.page}>
-        <DocHeader title="RECEIPT" docNumber={docNumber} />
-        <BillToSection
-          customer={customer}
-          order={order}
-          title="Receipt"
-          docNumber={docNumber}
-        />
-        <ItemsTable items={order.items} />
-        <TotalsSection order={order} />
-        <Text style={s.thankYouText}>Thank you for your purchase!</Text>
-        <CompanyStamp />
-        <LegalFooter />
+      <Page size="A4" style={rs.page}>
+        <View style={rs.watermarkContainer} fixed>
+          <Image src="/logo.png" style={rs.watermark} />
+        </View>
+        
+        {/* HEADER */}
+        <View style={rs.headerRow}>
+          <View style={rs.logoWrapper}>
+            <Image src="/logo.png" style={rs.logo} />
+          </View>
+          <View style={rs.headerRight}>
+            <Text style={rs.title}>RECEIPT</Text>
+            <View style={rs.docInfoRow}>
+              <Text style={rs.docInfoLabel}>RECEIPT NO. :</Text>
+              <Text style={rs.docInfoValue}>{docNumber}</Text>
+            </View>
+            <View style={rs.docInfoRow}>
+              <Text style={rs.docInfoLabel}>DATE :</Text>
+              <Text style={rs.docInfoValue}>{dateStr}</Text>
+            </View>
+          </View>
+        </View>
+
+        {/* FROM / BILL TO */}
+        <View style={rs.addressRow}>
+          <View style={rs.fromCol}>
+            <Text style={rs.sectionTitle}>FROM</Text>
+            <Text style={rs.companyName}>RZ MEGA RESOURCES</Text>
+            <Text style={rs.addressTextSmall}>202503066150 (003707379-A)</Text>
+            <Text style={rs.addressTextSmall}>rzmegaresources@gmail.com</Text>
+            <Text style={rs.addressTextSmall}>60182093758</Text>
+            <Text style={rs.addressTextSmall}>1979, Kampung Sesapan Batu Minangkabau (VO)</Text>
+            <Text style={rs.addressTextSmall}>43700 Beranang</Text>
+            <Text style={rs.addressTextSmall}>Selangor Darul Ehsan</Text>
+          </View>
+          <View style={rs.toCol}>
+            <Text style={rs.sectionTitle}>BILL TO</Text>
+            <Text style={rs.billToName}>{customer.name || customer.company}</Text>
+            <Text style={rs.billToText}>{customer.company}</Text>
+            <Text style={rs.billToText}>{customer.phone}</Text>
+          </View>
+        </View>
+
+        {/* TABLE */}
+        <View style={rs.table}>
+          <View style={rs.th}>
+            <Text style={rs.thCellLeft}>DESCRIPTION</Text>
+            <Text style={rs.thCellCenter}>PRICE/UNIT (RM)</Text>
+            <Text style={rs.thCellCenter}>QUANTITY</Text>
+            <Text style={rs.thCellCenter}>DISCOUNT</Text>
+            <Text style={rs.thCellRight}>AMOUNT (RM)</Text>
+          </View>
+          {order.items.map((item, idx) => (
+            <View key={idx} style={rs.tr}>
+              <Text style={rs.tdCellLeft}>{item.description}</Text>
+              <Text style={rs.tdCellCenter}>{item.unitPrice.toFixed(2)}</Text>
+              <Text style={rs.tdCellCenter}>{item.quantity}</Text>
+              <Text style={rs.tdCellCenter}>-</Text>
+              <Text style={rs.tdCellRight}>{item.total.toFixed(2)}</Text>
+            </View>
+          ))}
+        </View>
+
+        {/* BOTTOM SECTION (FIXED AT BOTTOM) */}
+        <View style={rs.footerContainer} fixed>
+          <View style={rs.bottomRow}>
+            {/* PAYMENT BOX + STAMP */}
+            <View style={rs.paymentBoxWrapper}>
+              <View style={rs.paymentBox}>
+                <View style={rs.paymentRedPanel}>
+                  <Text style={rs.paymentRedText}>PAYMENT</Text>
+                  <Text style={rs.paymentRedText}>RECEIVED</Text>
+                  <Text style={rs.paymentRedText}>FROM</Text>
+                </View>
+                <View style={rs.paymentWhitePanel}>
+                  <View style={rs.paymentWhiteTop}>
+                    <Text style={rs.paymentValueText}>{customer.name?.toUpperCase() || customer.company.toUpperCase()}</Text>
+                  </View>
+                  <View style={rs.paymentWhiteBottom}>
+                    <Text style={rs.paymentValueText}>MAYBANK</Text>
+                  </View>
+                </View>
+              </View>
+              
+              {/* STAMP UNDER PAYMENT BOX */}
+              <View style={rs.stampImageContainer}>
+                <Text style={{ fontSize: 8, color: GRAY_TEXT, opacity: 0.5, marginBottom: 5, zIndex: 10 }}>
+                  AUTHORISED SIGNATURE
+                </Text>
+                <Image src="/stamp.png" style={rs.stampImage} />
+                <View style={rs.signatureLine}>
+                  <Text style={rs.signatureText}>AUTHORISED SIGNATURE / COMPANY STAMP</Text>
+                </View>
+              </View>
+            </View>
+
+            {/* TOTALS */}
+            <View style={rs.totalsWrapper}>
+              <View style={rs.totalRow}>
+                <Text style={rs.totalLabel}>SUBTOTAL:</Text>
+                <Text style={rs.totalValue}>{order.subtotal.toFixed(2)}</Text>
+              </View>
+              <View style={rs.totalRow}>
+                <Text style={rs.totalLabel}>SHIPPING COST (RM) :</Text>
+                <Text style={rs.totalValue}>0.00</Text>
+              </View>
+              <View style={rs.totalRow}>
+                <Text style={rs.totalLabel}>DEPOSIT (RM) :</Text>
+                <Text style={rs.totalValue}>{depositAmount.toFixed(2)}</Text>
+              </View>
+              <View style={rs.totalRow}>
+                <Text style={rs.totalLabel}>
+                  {order.status === "Partially Paid" ? "BALANCE DUE (RM) :" : "FINAL PAYMENT (RM) :"}
+                </Text>
+                <Text style={rs.totalValue}>{balanceAmount.toFixed(2)}</Text>
+              </View>
+              
+              <View style={rs.amountPaidBox}>
+                <Text style={rs.amountPaidLabel}>AMOUNT PAID :</Text>
+                <Text style={rs.amountPaidValue}>RM {amountPaid.toFixed(2)}</Text>
+              </View>
+              
+              <Text style={rs.legalNote}>
+                This receipt is issued by RZ MEGA RESOURCES (003707379-A) under the Business Registration Act 1956 (Act 197). No SST is charged as this business is not registered under the Sales and Service Tax Act 2018 (Act 806).
+              </Text>
+            </View>
+          </View>
+        </View>
+
+        {/* FOOTER */}
+        <Text style={rs.footerText} fixed>Thank you for purchase!</Text>
       </Page>
     </Document>
   );
@@ -655,151 +311,293 @@ export function ReceiptDocument({ order, customer }: DocProps) {
 // QUOTATION DOCUMENT (2 pages)
 // ============================================
 
+const qs = StyleSheet.create({
+  page: { fontFamily: "Helvetica", fontSize: 11, paddingTop: 30, paddingBottom: 60, paddingHorizontal: 40, color: BLACK, position: "relative" },
+  watermarkContainer: { position: "absolute", top: 350, left: 100, width: 400, opacity: 0.1, zIndex: -1 },
+  watermark: { width: "100%", height: "auto" },
+  
+  // Header
+  headerRow: { flexDirection: "row", justifyContent: "space-between", alignItems: "flex-start", marginBottom: 30 },
+  logoWrapper: { width: "45%" },
+  logo: { width: 180, height: "auto" },
+  headerRight: { width: "45%", alignItems: "flex-end", paddingTop: 15 },
+  title: { fontSize: 36, fontFamily: "Helvetica-Bold", color: BLACK, letterSpacing: 1.5, marginBottom: 15 },
+  docInfoRow: { flexDirection: "row", justifyContent: "flex-end", marginBottom: 6, width: "100%" },
+  docInfoLabel: { fontSize: 10, fontFamily: "Helvetica-Bold", letterSpacing: 1, width: 105 },
+  docInfoValue: { fontSize: 10, textAlign: "right", width: 115 },
+
+  // From / Bill To
+  addressRow: { flexDirection: "row", justifyContent: "space-between", marginBottom: 30 },
+  fromCol: { width: "45%" },
+  toCol: { width: "45%", alignItems: "flex-end" },
+  sectionTitle: { fontSize: 11, fontFamily: "Helvetica-Bold", marginBottom: 6, textTransform: "uppercase" },
+  companyName: { fontSize: 13, fontFamily: "Helvetica-Bold", marginBottom: 4 },
+  addressTextSmall: { fontSize: 9.5, lineHeight: 1.5, color: BLACK },
+  addressTextBold: { fontSize: 9.5, fontFamily: "Helvetica-Bold", lineHeight: 1.5, color: BLACK },
+  billToName: { fontSize: 11, fontFamily: "Helvetica-Bold", marginBottom: 3, textAlign: "right" },
+  billToText: { fontSize: 9.5, color: BLACK, textAlign: "right", marginBottom: 2, textTransform: "uppercase" },
+
+  // Table
+  table: { width: "100%", marginBottom: 20 },
+  th: { flexDirection: "row", backgroundColor: RED, paddingVertical: 8, paddingHorizontal: 5 },
+  thCellLeft: { color: "white", fontSize: 10, fontFamily: "Helvetica-Bold", width: "40%", textTransform: "uppercase" },
+  thCellCenter: { color: "white", fontSize: 10, fontFamily: "Helvetica-Bold", width: "15%", textAlign: "center", textTransform: "uppercase" },
+  thCellRight: { color: "white", fontSize: 10, fontFamily: "Helvetica-Bold", width: "15%", textAlign: "right", textTransform: "uppercase" },
+  tr: { flexDirection: "row", paddingVertical: 10, paddingHorizontal: 5, borderBottomWidth: 0 },
+  tdCellLeft: { fontSize: 10, fontFamily: "Helvetica-Bold", width: "40%", textTransform: "uppercase" },
+  tdCellCenter: { fontSize: 10, width: "15%", textAlign: "center" },
+  tdCellRight: { fontSize: 10, width: "15%", textAlign: "right" },
+
+  // Bottom Section (Payment & Totals)
+  bottomContainer: { position: "absolute", bottom: 65, left: 40, right: 40 },
+  bottomRow: { flexDirection: "row", justifyContent: "space-between" },
+  
+  // Payment Box
+  paymentBoxWrapper: { width: "48%" },
+  paymentBox: { flexDirection: "row", borderWidth: 1, borderColor: BLACK },
+  paymentRedPanel: { backgroundColor: RED, padding: 8, width: "35%", justifyContent: "center" },
+  paymentRedText: { color: "white", fontSize: 9.5, fontFamily: "Helvetica-Bold", textAlign: "center", lineHeight: 1.5 },
+  paymentWhitePanel: { width: "65%" },
+  paymentWhiteTop: { paddingVertical: 8, paddingHorizontal: 10, borderBottomWidth: 1, borderBottomColor: BLACK, minHeight: 30, justifyContent: "center" },
+  paymentWhiteMiddle: { paddingVertical: 8, paddingHorizontal: 10, borderBottomWidth: 1, borderBottomColor: BLACK, minHeight: 30, justifyContent: "center" },
+  paymentWhiteBottom: { paddingVertical: 8, paddingHorizontal: 10, minHeight: 30, justifyContent: "center" },
+  paymentValueText: { fontSize: 9.5, color: BLACK },
+
+  // Totals
+  totalsWrapper: { width: "46%" },
+  totalRow: { flexDirection: "row", justifyContent: "flex-end", marginBottom: 8 },
+  totalLabel: { fontSize: 10.5, fontFamily: "Helvetica-Bold", width: "70%", textAlign: "left" },
+  totalValue: { fontSize: 10.5, width: "30%", textAlign: "right" },
+  totalValueBold: { fontSize: 10.5, fontFamily: "Helvetica-Bold", width: "30%", textAlign: "right" },
+  amountPaidBox: { backgroundColor: RED, paddingVertical: 10, paddingHorizontal: 10, flexDirection: "row", justifyContent: "space-between", marginTop: 10 },
+  amountPaidLabel: { color: "white", fontSize: 12, fontFamily: "Helvetica-Bold" },
+  amountPaidValue: { color: "white", fontSize: 12, fontFamily: "Helvetica-Bold" },
+
+  legalNote: { fontSize: 7, color: BLACK, fontStyle: "italic", lineHeight: 1.4, marginTop: 12 },
+
+  pageNumber: { position: "absolute", bottom: 20, left: 0, right: 0, textAlign: "center", color: GRAY_TEXT, fontSize: 11 },
+
+  // --- PAGE 2 ---
+  tcMainTitle: { fontSize: 16, fontFamily: "Helvetica-Bold", color: BLACK, marginBottom: 12, textTransform: "uppercase", textAlign: "center" },
+  tcTitle: { fontSize: 12, fontFamily: "Helvetica-Bold", color: BLACK, marginBottom: 4, textTransform: "uppercase" },
+  tcSection: { marginBottom: 10 },
+  tcBody: { fontSize: 9.5, lineHeight: 1.4, color: BLACK, textTransform: "uppercase", textAlign: "justify" },
+  tcAcceptance: { fontSize: 9.5, fontFamily: "Helvetica-Bold", color: BLACK, marginTop: 15, textTransform: "uppercase" },
+  
+  tcItalicBox: { marginTop: 15, width: 220 },
+  tcItalicText: { fontSize: 8.5, color: BLACK, fontStyle: "italic", lineHeight: 1.4, textAlign: "justify" },
+
+  scissorLineContainer: { flexDirection: "row", alignItems: "center", marginVertical: 18 },
+  dashedLine: { flex: 1, borderBottomWidth: 1, borderBottomColor: BLACK, borderStyle: "dashed" },
+  scissorIconText: { fontSize: 16, paddingLeft: 5 }, // Unicode scissor
+
+  confirmText: { fontSize: 9.5, fontFamily: "Helvetica-Bold", textTransform: "uppercase", marginBottom: 25, lineHeight: 1.4 },
+
+  sigBlock: { marginTop: 45 },
+  sigDottedLine: { borderBottomWidth: 1, borderBottomColor: BLACK, borderStyle: "dotted", width: 125, marginBottom: 6 },
+  sigLabelBold: { fontSize: 9.5, fontFamily: "Helvetica-Bold", textTransform: "uppercase" },
+  sigLabel: { fontSize: 9.5, textTransform: "uppercase", marginTop: 5 },
+  
+  stampAutoText: { fontSize: 7.5, color: BLACK, fontStyle: "italic", textAlign: "center", marginTop: 20 },
+});
+
 export function QuotationDocument({ order, customer }: DocProps) {
   const seq = extractSequence(order.id);
   const docNumber = generateDocReference("QT", seq);
   const issuedDate = toJsDate(order.dateIssued);
-  const validityDate = addWorkingDays(issuedDate, 10);
 
   return (
     <Document>
-      {/* PAGE 1: Quotation */}
-      <Page size="A4" style={s.page}>
-        <DocHeader title="QUOTATION" docNumber={docNumber} />
-        <BillToSection
-          customer={customer}
-          order={order}
-          title="Quotation"
-          docNumber={docNumber}
-        />
-        <ItemsTable items={order.items} />
-        <TotalsSection order={order} />
-        <CompanyStamp />
-        <LegalFooter />
+      {/* PAGE 1 */}
+      <Page size="A4" style={qs.page}>
+        <View style={qs.watermarkContainer} fixed>
+          <Image src="/logo.png" style={qs.watermark} />
+        </View>
+
+        {/* HEADER */}
+        <View style={qs.headerRow}>
+          <View style={qs.logoWrapper}>
+            <Image src="/logo.png" style={qs.logo} />
+          </View>
+          <View style={qs.headerRight}>
+            <Text style={qs.title}>QUOTATION</Text>
+            <View style={qs.docInfoRow}>
+              <Text style={qs.docInfoLabel}>QUOTATION NO. :</Text>
+              <Text style={qs.docInfoValue}>{docNumber}</Text>
+            </View>
+            <View style={qs.docInfoRow}>
+              <Text style={qs.docInfoLabel}>DATE :</Text>
+              <Text style={qs.docInfoValue}>{fmtDateCaps(issuedDate)}</Text>
+            </View>
+          </View>
+        </View>
+
+        {/* FROM / BILL TO */}
+        <View style={qs.addressRow}>
+          <View style={qs.fromCol}>
+            <Text style={qs.sectionTitle}>FROM</Text>
+            <Text style={qs.companyName}>RZ MEGA RESOURCES</Text>
+            <Text style={qs.addressTextBold}>202503066150 (003707379-A)</Text>
+            <Text style={qs.addressTextBold}>rzmegaresources@gmail.com</Text>
+            <Text style={qs.addressTextBold}>601127205895</Text>
+            <Text style={qs.addressTextSmall}>1979, Kampung Sesapan Batu Minangkabau (VO)</Text>
+            <Text style={qs.addressTextSmall}>43700 Beranang</Text>
+            <Text style={qs.addressTextSmall}>Selangor Darul Ehsan</Text>
+          </View>
+          <View style={qs.toCol}>
+            <Text style={qs.sectionTitle}>BILL TO</Text>
+            <Text style={qs.billToName}>{customer.name || customer.company}</Text>
+            <Text style={qs.billToText}>{customer.company}</Text>
+            <Text style={qs.billToText}>{customer.address}</Text>
+            <Text style={qs.billToText}>{customer.phone}</Text>
+          </View>
+        </View>
+
+        {/* TABLE */}
+        <View style={qs.table}>
+          <View style={qs.th}>
+            <Text style={qs.thCellLeft}>DESCRIPTION</Text>
+            <Text style={qs.thCellCenter}>PRICE/UNIT (RM)</Text>
+            <Text style={qs.thCellCenter}>QUANTITY</Text>
+            <Text style={qs.thCellCenter}>DISCOUNT</Text>
+            <Text style={qs.thCellRight}>AMOUNT (RM)</Text>
+          </View>
+          {order.items.map((item, idx) => (
+            <View key={idx} style={qs.tr}>
+              <Text style={qs.tdCellLeft}>{item.description}</Text>
+              <Text style={qs.tdCellCenter}>{item.unitPrice.toFixed(2)}</Text>
+              <Text style={qs.tdCellCenter}>{item.quantity}</Text>
+              <Text style={qs.tdCellCenter}>-</Text>
+              <Text style={qs.tdCellRight}>{item.total.toFixed(2)}</Text>
+            </View>
+          ))}
+        </View>
+
+        {/* BOTTOM SECTION */}
+        <View style={qs.bottomContainer} fixed>
+          <View style={qs.bottomRow}>
+            {/* PAYMENT DETAILS */}
+            <View style={qs.paymentBoxWrapper}>
+              <View style={qs.paymentBox}>
+                <View style={qs.paymentRedPanel}>
+                  <Text style={qs.paymentRedText}>PAYMENT</Text>
+                  <Text style={qs.paymentRedText}>DETAILS</Text>
+                </View>
+                <View style={qs.paymentWhitePanel}>
+                  <View style={qs.paymentWhiteTop}>
+                    <Text style={qs.paymentValueText}>RZ MEGA RESOURCES</Text>
+                  </View>
+                  <View style={qs.paymentWhiteMiddle}>
+                    <Text style={qs.paymentValueText}>HONG LEONG BANK</Text>
+                  </View>
+                  <View style={qs.paymentWhiteBottom}>
+                    <Text style={qs.paymentValueText}>06900108226</Text>
+                  </View>
+                </View>
+              </View>
+            </View>
+
+            {/* TOTALS */}
+            <View style={qs.totalsWrapper}>
+              <View style={qs.totalRow}>
+                <Text style={qs.totalLabel}>SUBTOTAL:</Text>
+                <Text style={qs.totalValueBold}>{order.subtotal.toFixed(2)}</Text>
+              </View>
+              <View style={qs.totalRow}>
+                <Text style={qs.totalLabel}>DISCOUNT (RM) :</Text>
+                <Text style={qs.totalValueBold}>{(order.discount || 0).toFixed(2)}</Text>
+              </View>
+              <View style={qs.totalRow}>
+                <Text style={qs.totalLabel}>SHIPPING COST (RM) :</Text>
+                <Text style={qs.totalValueBold}>{(order.shippingCost || 0).toFixed(2)}</Text>
+              </View>
+              <View style={qs.totalRow}>
+                <Text style={qs.totalLabel}>DEPOSIT (RM) :</Text>
+                <Text style={qs.totalValueBold}>{(order.deposit || 0).toFixed(2)}</Text>
+              </View>
+              <View style={qs.totalRow}>
+                <Text style={qs.totalLabel}>FINAL PAYMENT (RM) :</Text>
+                <Text style={qs.totalValue}>{order.grandTotal.toFixed(2)}</Text>
+              </View>
+              
+              <View style={qs.amountPaidBox}>
+                <Text style={qs.amountPaidLabel}>TOTAL AMOUNT :</Text>
+                <Text style={qs.amountPaidValue}>RM {order.grandTotal.toFixed(2)}</Text>
+              </View>
+
+              <Text style={qs.legalNote}>
+                This quotation is issued by RZ MEGA RESOURCES (003707379-A) under the Business Registration Act 1956 (Act 197). No SST is charged as this business is not registered under the Sales and Service Tax Act 2018 (Act 806).
+              </Text>
+            </View>
+          </View>
+        </View>
+
+        <Text style={qs.pageNumber} render={({ pageNumber, totalPages }) => `Page ${pageNumber}/${totalPages}`} fixed />
       </Page>
 
-      {/* PAGE 2: Terms & Conditions + Acceptance */}
-      <Page size="A4" style={s.page}>
-        <View style={s.redLine} />
-        <Text style={[s.tcTitle, { marginTop: 14 }]}>
-          Terms and Conditions
-        </Text>
-
-        {/* 1. Quotation Validity */}
-        <View style={s.tcSection}>
-          <Text style={s.tcHeading}>1. Quotation Validity</Text>
-          <Text style={s.tcBody}>
-            This quotation is valid for 10 working days from the date of issue (
-            {fmtDateCaps(issuedDate)}). The quotation will expire on{" "}
-            {fmtDateCaps(validityDate)}. After expiry, prices and availability are
-            subject to confirmation.
-          </Text>
+      {/* PAGE 2 */}
+      <Page size="A4" style={qs.page}>
+        <View style={qs.watermarkContainer} fixed>
+          <Image src="/logo.png" style={qs.watermark} />
         </View>
 
-        {/* 2. Scope of Work */}
-        <View style={s.tcSection}>
-          <Text style={s.tcHeading}>2. Scope of Work</Text>
-          <Text style={s.tcBody}>
-            The services and/or products listed in this quotation are as
-            described and agreed upon. Any additional work or changes to the
-            scope will be quoted separately and must be agreed in writing before
-            commencement.
-          </Text>
-        </View>
-
-        {/* 3. Payment Terms */}
-        <View style={s.tcSection}>
-          <Text style={s.tcHeading}>3. Payment Terms</Text>
-          <Text style={s.tcBody}>
-            A deposit of 50% of the total amount is required upon acceptance of
-            this quotation. The remaining balance is due upon completion and
-            delivery. All payments must be made via bank transfer to the account
-            specified below.
-          </Text>
-        </View>
-
-        {/* 4. Cancellation Policy */}
-        <View style={s.tcSection}>
-          <Text style={s.tcHeading}>4. Cancellation Policy</Text>
-          <Text style={s.tcBody}>
-            Cancellation must be made in writing at least 3 working days before
-            the commencement of work. Any deposits paid are non-refundable. If
-            cancellation occurs after work has commenced, the client is liable
-            for any costs incurred up to the date of cancellation.
-          </Text>
-        </View>
-
-        {/* 5. Warranty & Liability */}
-        <View style={s.tcSection}>
-          <Text style={s.tcHeading}>5. Warranty & Liability</Text>
-          <Text style={s.tcBody}>
-            RZ Mega Resources warrants the quality of work and materials for a
-            period of 30 days from delivery. Liability is limited to the total
-            value of the quotation. RZ Mega Resources shall not be liable for
-            any indirect or consequential damages.
-          </Text>
-        </View>
-
-        {/* Payment Details Box */}
-        <View style={s.paymentBox}>
-          <Text style={s.paymentTitle}>Payment Details</Text>
-          <Text style={s.paymentDetail}>Bank: Hong Leong Bank</Text>
-          <Text style={s.paymentDetail}>Account Name: RESO</Text>
-          <Text style={s.paymentDetail}>Account Number: 06900108226</Text>
-          <Text style={s.paymentDetail}>Reference: {docNumber}</Text>
-        </View>
-
-        {/* ACCEPTANCE CONFIRMATION */}
-        <Text style={s.acceptTitle}>Acceptance Confirmation</Text>
-        <Text
-          style={{
-            fontSize: 8,
-            color: GRAY_TEXT,
-            textAlign: "center",
-            marginBottom: 15,
-            lineHeight: 1.6,
-          }}
-        >
-          By signing below, the client confirms acceptance of the quotation{" "}
-          {docNumber} and agrees to the Terms and Conditions stated above.
-        </Text>
-
-        {/* Signature Block */}
-        <View style={s.sigBlock}>
-          {/* Company Signature (with image) */}
-          <View style={s.sigBox}>
-            <View style={[s.sigImageContainer, { position: "relative" }]}>
-              <Text style={{ position: "absolute", bottom: 5, left: 15, fontSize: 8, color: GRAY_TEXT, opacity: 0.5 }}>
-                AUTHORISED SIGNATURE
-              </Text>
-              <Image style={{ width: 120, opacity: 0.9, position: "absolute", bottom: -10, left: 20 }} src="/stamp.png" />
+        {/* HEADER */}
+        <View style={qs.headerRow}>
+          <View style={qs.logoWrapper}>
+            <Image src="/logo.png" style={qs.logo} />
+          </View>
+          <View style={qs.headerRight}>
+            <Text style={qs.title}>QUOTATION</Text>
+            <View style={qs.docInfoRow}>
+              <Text style={qs.docInfoLabel}>QUOTATION NO. :</Text>
+              <Text style={qs.docInfoValue}>{docNumber}</Text>
             </View>
-            <View
-              style={{
-                borderBottomWidth: 1,
-                borderBottomColor: BLACK,
-                marginBottom: 5,
-              }}
-            />
-            <Text style={s.sigLabel}>Authorized Signature</Text>
-            <Text style={s.sigName}>RZ Mega Resources</Text>
-            <Text style={s.sigLabel}>Date: {fmtDateCaps(issuedDate)}</Text>
-            <Text style={s.stampAutoText}>
-              (GENERATED AUTOMATICALLY. NO SIGNATURE FROM RZ MEGA RESOURCES IS REQUIRED.)
-            </Text>
-          </View>
-
-          {/* Client Acceptance */}
-          <View style={s.sigBox}>
-            <View style={s.sigLine} />
-            <Text style={s.sigLabel}>Client Acceptance Signature</Text>
-            <Text style={s.sigName}>{customer.name}</Text>
-            <Text style={s.sigLabel}>{customer.company}</Text>
-            <Text style={s.sigLabel}>Date: _______________</Text>
+            <View style={qs.tcItalicBox}>
+              <Text style={qs.tcItalicText}>Kindly return a signed copy of the quotation below. This acceptance confirmation must be returned to us via email for further action. Any cancellation must be officially communicated to RZ Mega Resources.</Text>
+            </View>
           </View>
         </View>
 
-        <LegalFooter />
+        {/* TERMS & CONDITIONS */}
+        <Text style={qs.tcMainTitle}>TERMS AND CONDITIONS</Text>
+        
+        <View style={qs.tcSection}>
+          <Text style={qs.tcTitle}>1. QUOTATION VALIDITY</Text>
+          <Text style={qs.tcBody}>THIS QUOTATION IS VALID FOR 10 WORKING DAYS FROM THE DATE OF ISSUE ({fmtDateCaps(issuedDate)}). RZ MEGA RESOURCES RESERVES THE RIGHT TO REVISE THE PRICING OR TERMS AFTER THIS PERIOD HAS EXPIRED.</Text>
+        </View>
+
+        <View style={qs.tcSection}>
+          <Text style={qs.tcTitle}>2. SCOPE OF WORK</Text>
+          <Text style={qs.tcBody}>THE PRODUCTS OR SERVICES PROVIDED ARE STRICTLY LIMITED TO THE DESCRIPTIONS AND QUANTITIES LISTED IN THIS QUOTATION. ANY ADDITIONAL REQUESTS, MODIFICATIONS, OR ADD-ONS OUTSIDE THE ORIGINAL AGREED SCOPE WILL BE CONSIDERED EXTRA WORK AND WILL BE SUBJECT TO ADDITIONAL CHARGES.</Text>
+        </View>
+
+        <View style={qs.tcSection}>
+          <Text style={qs.tcTitle}>3. DELIVERY</Text>
+          <Text style={qs.tcBody}>THE ESTIMATED TIMELINE FOR DELIVERY OR COMPLETION WILL BE COMMUNICATED UPON RECEIPT OF THE DEPOSIT.</Text>
+        </View>
+
+        <View style={qs.tcSection}>
+          <Text style={qs.tcTitle}>4. CANCELLATION POLICY</Text>
+          <Text style={qs.tcBody}>IN THE EVENT OF CANCELLATION BY THE CLIENT AFTER THE DEPOSIT HAS BEEN PAID AND WORK/PROCESSING HAS COMMENCED, THE DEPOSIT IS STRICTLY NON-REFUNDABLE TO COVER THE COST OF LABOR, MATERIALS, AND RESOURCES ALREADY UTILIZED BY RZ MEGA RESOURCES.</Text>
+        </View>
+
+        <Text style={qs.tcAcceptance}>ACCEPTANCE OF TERMS: BY PROCEEDING WITH THE DEPOSIT PAYMENT, THE CLIENT ACKNOWLEDGES THAT THEY HAVE READ, UNDERSTOOD, AND AGREED TO THE TERMS AND CONDITIONS STATED ABOVE.</Text>
+
+        {/* SCISSOR LINE REMOVED */}
+
+        <Text style={qs.confirmText}>I/WE HEREBY CONFIRM THE ORDER AND ACCEPT THE QUOTATION OFFERED ABOVE, AND AGREE TO ALL THE TERMS AND CONDITIONS STATED.</Text>
+
+        <View style={qs.sigBlock}>
+          <View style={qs.sigDottedLine} />
+          <Text style={qs.sigLabelBold}>(SIGNATURE)</Text>
+          <Text style={qs.sigLabel}>NAME:</Text>
+          <Text style={qs.sigLabel}>POSITION / COMPANY STAMP:</Text>
+          <Text style={qs.sigLabel}>DATE:</Text>
+        </View>
+
+        <Text style={qs.stampAutoText}>(GENERATED AUTOMATICALLY. NO SIGNATURE FROM RZ MEGA RESOURCES IS REQUIRED.)</Text>
+
+        <Text style={qs.pageNumber} render={({ pageNumber, totalPages }) => `Page ${pageNumber}/${totalPages}`} fixed />
       </Page>
     </Document>
   );

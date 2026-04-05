@@ -1,15 +1,15 @@
 import { db } from '@/lib/firebase';
 import {
   collection,
-  doc,
   addDoc,
   getDocs,
-  updateDoc,
-  deleteDoc,
   query,
   where,
   orderBy,
   Timestamp,
+  doc,
+  updateDoc,
+  deleteDoc,
 } from 'firebase/firestore';
 import type { Customer, Order, Expense, DashboardStats, Employee } from '@/types';
 
@@ -46,6 +46,16 @@ export async function getCustomers(): Promise<Customer[]> {
   }
 }
 
+export async function deleteCustomer(id: string): Promise<void> {
+  try {
+    const docRef = doc(db, 'customers', id);
+    await deleteDoc(docRef);
+  } catch (error) {
+    console.error('Failed to delete customer:', error);
+    throw new Error('Failed to delete customer.');
+  }
+}
+
 // ============================================
 // ORDERS
 // ============================================
@@ -67,14 +77,45 @@ export async function createOrder(
 
 export async function getOrders(): Promise<Order[]> {
   try {
-    const snapshot = await getDocs(collection(db, 'orders'));
-    return snapshot.docs.map((doc) => ({
-      id: doc.id,
-      ...doc.data(),
+    const p = query(collection(db, 'orders'), orderBy('dateIssued', 'desc'));
+    const snapshot = await getDocs(p);
+    return snapshot.docs.map((d) => ({
+      id: d.id,
+      ...d.data(),
     })) as Order[];
   } catch (error) {
     console.error('Failed to get orders:', error);
     throw new Error('Failed to get orders.');
+  }
+}
+
+export async function updateOrder(
+  orderId: string,
+  data: Partial<Omit<Order, 'id' | 'dateIssued'>>
+): Promise<void> {
+  try {
+    const orderRef = doc(db, 'orders', orderId);
+    
+    // If we're updating status to Paid and we don't have a datePaid, add it.
+    const updatePayload: Record<string, unknown> = { ...data };
+    if (data.status === 'Paid') {
+      updatePayload.datePaid = Timestamp.now();
+    }
+    
+    await updateDoc(orderRef, updatePayload);
+  } catch (error) {
+    console.error('Failed to update order:', error);
+    throw new Error('Failed to update order.');
+  }
+}
+
+export async function deleteOrder(id: string): Promise<void> {
+  try {
+    const docRef = doc(db, 'orders', id);
+    await deleteDoc(docRef);
+  } catch (error) {
+    console.error('Failed to delete order:', error);
+    throw new Error('Failed to delete order.');
   }
 }
 
@@ -107,6 +148,16 @@ export async function getExpenses(): Promise<Expense[]> {
   } catch (error) {
     console.error('Failed to get expenses:', error);
     throw new Error('Failed to get expenses.');
+  }
+}
+
+export async function deleteExpense(id: string): Promise<void> {
+  try {
+    const docRef = doc(db, 'expenses', id);
+    await deleteDoc(docRef);
+  } catch (error) {
+    console.error('Failed to delete expense:', error);
+    throw new Error('Failed to delete expense.');
   }
 }
 
